@@ -1,8 +1,8 @@
 # Stats
 
-Attributes with a base value and modifiers (speed, armor, max health), recomputed in one fixed order. All values are **fixed-point integers, 1000 = 1.0**, so results are bit-identical on every platform. Part of the combat set (`tags`, `stats`, `effects`, `health`).
+Attributes such as speed, armor and max health: a base value and the modifiers on it, from items, effects or anything else. Part of the combat set (`tags`, `stats`, `effects`, `health`).
 
-- Version 0.2.0, engine 0.9, no required modules
+- Version 0.2.1, engine 0.9, no required modules
 - State: `stats::Stats` (16 `Stat`: `base`, `value`, `min`, `max`)
 - Simulation: `sim/Stats.h`
 
@@ -21,7 +21,7 @@ Whatever order modifiers are listed in:
 3. `Multiply`: each factor is applied in turn (64-bit intermediates, division truncates toward zero)
 4. `Override`: the last one in list order replaces the result
 
-Then the value is clamped to `[min, max]`.
+Then the value is clamped to `[min, max]`. All values are **fixed-point integers, 1000 = 1.0**, so results are bit-identical on every platform.
 
 ## Adding
 
@@ -52,4 +52,5 @@ Normally the `effects` module collects the modifiers for you.
 
 ## Version history
 
+- 0.2.1: short summary, features, Korean text, cover and demo clip for the registry site
 - 0.2.0: demo in the editor (`editor/`)

@@ -1,12 +1,14 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name stats
-version 0.2.0
+version 0.2.1
 engine 0.9
 title Stats
 summary Attributes with base values and modifiers
 category combat
 features Add, percent, multiply or replace | Minimum and maximum limits | Same result in any order added
+summary.ko 기본값과 보정치로 계산하는 능력치
+features.ko 더하기, 퍼센트, 곱하기, 덮어쓰기 | 최솟값과 최댓값 | 더한 순서와 상관없이 같은 결과
 tags gameplay combat
 icon combat
 requires
