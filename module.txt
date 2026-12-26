@@ -4,7 +4,9 @@ name stats
 version 0.2.0
 engine 0.9
 title Stats
-summary Fixed-point attributes with base values and modifiers recomputed in a fixed order
+summary Attributes with base values and modifiers
+category combat
+features Add, percent, multiply or replace | Minimum and maximum limits | Same result in any order added
 tags gameplay combat
 icon combat
 requires
