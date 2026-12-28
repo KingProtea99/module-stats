@@ -23,6 +23,21 @@ Whatever order modifiers are listed in:
 
 Then the value is clamped to `[min, max]`. All values are **fixed-point integers, 1000 = 1.0**, so results are bit-identical on every platform.
 
+## Designer surface
+
+Registers no system: it is the arithmetic under `effects`, which has the designer's side (changes to speed, maximum health and damage taken, their amounts and durations). Use `effects` in `game.compose`; `tools/kit.ps1 add combat` adds both.
+
+| | |
+|---|---|
+| Attaches to | nothing by itself (`game.compose` can't `use` it); `effects` uses it on the kinds it is on |
+| Numbers | none |
+| Rows | none |
+| Scene objects | none |
+| Events | none |
+| Actions | none |
+| UI bindings | none |
+| Rule conditions and effects | none |
+
 ## Adding
 
 ```
